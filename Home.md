@@ -89,6 +89,8 @@ To begin using this repository, clone it using:
 ```bash
 git clone <repo-url>
 
+---
+
 ## Inferences & Insights
 
 Some of the valuable insights that can be derived from this analysis include:
